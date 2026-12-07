@@ -21,11 +21,11 @@ dev = "fastapi_template.main:run_dev"
 [dependency-groups]
 dev = [
   "basedpyright>=1.40.2,<2.0.0",
-  "httpx>=0.28.1,<1.0.0",
+  "httpx>=0.29.0,<1.0.0",
   "mkdocs>=1.6.1,<2.0.0",
   "mkdocs-material>=9.8.2,<10.0.0",
   "mkdocstrings[python]>=1.0.6,<2.0.0",
-  "prek>=0.5.11,<1.0.0",
+  "prek>=0.5.12,<1.0.0",
   "pytest>=9.2.0,<10.0.0",
   "pytest-cov>=7.1.0",
   "ruff>=0.17.6,<1.0.0",
