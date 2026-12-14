@@ -5,8 +5,8 @@ description = "FastAPI template with strict typing and repository pattern."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-  "fastapi>=0.165.0,<1.0.0",
-  "opentelemetry-api>=1.45.2",
+  "fastapi>=0.165.2,<1.0.0",
+  "opentelemetry-api>=1.46.1",
   "opentelemetry-exporter-otlp-proto-grpc>=1.45.2",
   "opentelemetry-instrumentation-fastapi>=0.65b0",
   "opentelemetry-instrumentation-logging>=0.65b0",
@@ -21,11 +21,11 @@ dev = "fastapi_template.main:run_dev"
 [dependency-groups]
 dev = [
   "basedpyright>=1.40.2,<2.0.0",
-  "httpx>=0.28.1,<1.0.0",
+  "httpx>=0.29.0,<1.0.0",
   "mkdocs>=1.6.1,<2.0.0",
   "mkdocs-material>=9.8.2,<10.0.0",
   "mkdocstrings[python]>=1.0.6,<2.0.0",
-  "prek>=0.5.11,<1.0.0",
+  "prek>=0.6.1,<1.0.0",
   "pytest>=9.2.0,<10.0.0",
   "pytest-cov>=7.1.0",
   "ruff>=0.17.6,<1.0.0",
